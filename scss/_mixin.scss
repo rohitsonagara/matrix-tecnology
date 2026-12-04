@@ -5,7 +5,23 @@
   padding-top:$pt;
   padding-bottom: $pb;
 }
+@mixin text($fn:16px,$lh:18px,$co:vars.$bg-color,$fm:"Roboto-Bold",$br:4px solid vars.$yellow,$pl:20px){
+  font-size: $fn;
+  line-height: $lh;
+  color: vars.$bg-color;
+  font-family: $fm;
+  border-left: $br;
+  padding-left: $pl;
+}
 
+@mixin small($fn:60px,$lh:70px,$co:vars.$bg-color,$fm:"Poppins-SemiBold",$tt:capitalize,$mt:20px){
+   font-size: $fn;
+  line-height: $lh;
+  color: $co;
+  font-family: $fm;
+  text-transform: $tt;
+  margin-top: $mt;
+}
 
 
 $screen-xxs-max: 480px;

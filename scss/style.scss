@@ -132,21 +132,11 @@ img {
   font-family: "Roboto-Regular";
 }
 span {
-  font-size: 16px;
-  line-height: 18px;
-  color: vars.$bg-color;
-  font-family: "Roboto-Bold";
-  border-left: 4px solid vars.$yellow;
-  padding-left: 20px;
+  @include mix.text;
 }
 
 h2 {
-  font-size: 60px;
-  line-height: 70px;
-  color: vars.$bg-color;
-  font-family: "Poppins-SemiBold";
-  text-transform: capitalize;
-  margin-top: 20px;
+ @include mix.small;
 }
 
 nav#menu {
@@ -221,16 +211,10 @@ nav#menu {
         gap: 20px;
 
         p {
-          color: vars.$white;
-          font-family: "Roboto-Bold";
-          font-size: 14px;
-          line-height: 16px;
+          @include mix.small($fn:14PX,$lh:16px,$co:vars.$white,$fm:"Roboto-Bold",$mt:0);
 
           span {
-            color: vars.$yellow;
-            font-family: "Roboto-Bold";
-            font-size: 14px;
-            line-height: 16px;
+           @include mix.small($fn:14PX,$lh:16px,$co:vars.$yellow,$fm:"Roboto-Bold",$mt:0);
             margin-right: 10px;
             padding-left: 0;
             border: 0;
