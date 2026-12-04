@@ -1,4 +1,4 @@
-@use "variable" as vars;
+@use "variable" as vars
 @use "mixin" as mix;
 
 @font-face {
@@ -494,16 +494,14 @@ header {
 }
 
 .banner-section {
-  padding-top: 80px;
-  padding-bottom: 80px;
+  @include mix.padding;
   background: vars.$ligh-white;
 
   @include mix.breakpoint(lg) {
-    @include mix.iped;
+    @include mix.padding($pt:60px,$pb:60px);
   }
   @include mix.breakpoint(sm) {
-    padding-top: 40px;
-    padding-bottom: 40px;
+    @include mix.padding($pt:40px,$pb:40px);
   }
 
   .flex {
@@ -697,17 +695,16 @@ header {
 }
 
 .logos {
-  padding-top: 80px;
-  padding-bottom: 80px;
+  @include mix.padding;
   overflow: hidden;
   background: vars.$ligh-white;
 
   @include mix.breakpoint(lg) {
-    @include mix.iped;
+   @include mix.padding($pt:60px,$pb:60px);
   }
 
   @include mix.breakpoint(sm) {
-    @include mix.mobile;
+     @include mix.padding($pt:40px,$pb:40px);
   }
 
   .item {
@@ -740,14 +737,14 @@ header {
 /*section-two*/
 
 .section-two {
-  padding-top: 80px;
+  @include mix.padding($pb:0);
   background: vars.$white;
 
   @include mix.breakpoint(lg) {
-    @include mix.iped;
+  @include mix.padding($pt:60px,$pb:60px);
   }
   @include mix.breakpoint(sm) {
-    @include mix.mobile;
+     @include mix.padding($pt:40px,$pb:40px);
   }
 
   .flex {
@@ -885,18 +882,17 @@ header {
 /*banner-second*/
 
 .banner-four {
-  padding-top: 80px;
-  padding-bottom: 80px;
+ @include mix.padding;
   background: url(../images/banner-second.png) no-repeat top center;
   height: 800px;
   position: relative;
   background-size: cover;
 
   @include mix.breakpoint(lg) {
-    @include mix.iped;
+ @include mix.padding($pt:60px,$pb:60px);
   }
   @include mix.breakpoint(sm) {
-    @include mix.mobile;
+     @include mix.padding($pt:40px,$pb:40px);
   }
 
   a.play {
@@ -982,19 +978,17 @@ header {
 /*section-five start*/
 
 .section-five {
-  padding-top: 110px;
-  padding-bottom: 80px;
+ @include mix.padding($pt:110px);
   background: vars.$white;
   position: relative;
   z-index: -9;
 
   @include mix.breakpoint(lg) {
-    @include mix.iped;
+  @include mix.padding($pt:60px,$pb:60px);
   }
 
   @include mix.breakpoint(sm) {
-    @include mix.mobile;
-    padding-top: 110px;
+     @include mix.padding($pt:110px,$pb:40px);
   }
 
   img {
@@ -1156,17 +1150,16 @@ header {
 /*section-six start*/
 
 .section-six {
-  padding-top: 80px;
-  padding-bottom: 80px;
+@include mix.padding;
   position: relative;
   overflow: hidden;
 
   @include mix.breakpoint(lg) {
-    @include mix.iped;
+   @include mix.padding($pt:60px,$pb:60px);
   }
 
   @include mix.breakpoint(sm) {
-    @include mix.mobile;
+      @include mix.padding($pt:40px,$pb:40px);
   }
 
   &:before {
@@ -1329,15 +1322,14 @@ header {
 /*section-seven start*/
 
 .section-seven {
-  padding-top: 110px;
-  padding-bottom: 135px;
+@include mix.padding($pt:110px,$pb:135px);
   background: vars.$light-white;
 
   @include mix.breakpoint(lg) {
-    @include mix.iped;
+ @include mix.padding($pt:60px,$pb:60px);
   }
-  @include mix.breakpoint(lg) {
-    @include mix.mobile;
+  @include mix.breakpoint(sm) {
+     @include mix.padding($pt:40px,$pb:40px);
   }
 
   .center {
@@ -1481,8 +1473,8 @@ header {
 /*section-eight start*/
 
 .section-eight {
+  @include mix.padding($pt:60px,$pb:60px);
   overflow: hidden;
-  padding: 60px 0;
   background: white;
   white-space: nowrap;
   position: relative;
@@ -1536,16 +1528,14 @@ header {
 }
 
 .section-three {
-  padding-top: 80px;
-  padding-bottom: 140px;
+ @include mix.padding($pb:140px);
   background: vars.$white;
 
   @include mix.breakpoint(lg) {
-    @include mix.iped;
+    @include mix.padding($pt:60px,$pb:60px);
   }
   @include mix.breakpoint(sm) {
-    padding-top: 40px;
-    padding-bottom: 40px;
+     @include mix.padding($pt:40px,$pb:40px);
   }
 
   .flex {
@@ -1808,15 +1798,14 @@ header {
 }
 
 footer {
-  padding-top: 80px;
-  padding-bottom: 80px;
+ @include mix.padding;
   position: relative;
   @include mix.breakpoint(lg) {
-    @include mix.iped;
+   @include mix.padding($pt:60px,$pb:60px);
   }
 
   @include mix.breakpoint(sm) {
-    @include mix.mobile;
+    @include mix.padding($pt:40px,$pb:40px);
   }
   .row {
     max-width: 1180px;

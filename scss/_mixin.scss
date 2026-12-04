@@ -1,12 +1,11 @@
-@mixin iped{
-  padding-top:60px;
-  padding-bottom: 60px;
+@use "variable" as vars;
+
+
+@mixin padding($pt:80px,$pb:80px){
+  padding-top:$pt;
+  padding-bottom: $pb;
 }
 
-@mixin mobile{
-  padding-top:40px;
-  padding-bottom: 40px;
-}
 
 
 $screen-xxs-max: 480px;
