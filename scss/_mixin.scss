@@ -22,7 +22,23 @@
   text-transform: $tt;
   margin-top: $mt;
 }
-
+@mixin box($fn:14px,$lh:16px,$d:inline-block,$co:vars.$white,$fm:"Roboto-Bold){
+   font-size: $fn;
+  line-height: $lh;
+display: $d;
+  color: $c;
+  font-family:$fm ;
+ }
+ @mixin include($h:60px,$w:100%,$br:0,$bg:vars.$yellow,$fn:16px,$lh:18px,$co:vars.$bg-color){
+  height: $h;
+    width: $w;
+    border: $br;
+    background-color: $bg;
+    font-size: $fn;
+    line-height: $lh;
+    color: $co;    
+    cursor:pointer;
+ }
 
 $screen-xxs-max: 480px;
 $screen-xs-max: 640px;
