@@ -229,6 +229,7 @@ nav#menu {
             margin-right: 10px;
           }
         }
+
       }
     }
 
@@ -260,7 +261,7 @@ nav#menu {
     }
   }
 }
-
+ 
 .mobile-menu {
   a {
     img {
@@ -437,7 +438,7 @@ header {
         }
 
         input[type="submit"] {
-             @include mix.include($);     
+             @include mix.include;     
           margin-left: 20px;
           position: relative;
 
@@ -985,6 +986,7 @@ header {
             }
           }
           a {
+
             display: inline-block;
             text-align: left;
             color: #ffc13e;
@@ -1508,12 +1510,8 @@ header {
           }
         }
         a {
-          display: inline-block;
-          font-size: 16px;
-          line-height: 18px;
-          font-family: "Roboto-Bold";
+          @include mix.box($fn:16px,$lh:18px,$d:inline-block,$co:vars.$bg-color,$fm:"Roboto-Bold);
           background: vars.$yellow;
-          color: vars.$bg-color;
           padding: 15px 30px;
           margin-top: 30px;
           position: relative;
@@ -1591,15 +1589,9 @@ header {
           }
 
           input[type="text"] {
-            width: 100%;
-            height: 65px;
+            @include mix.include($h:65px,$w:100%,$br:0,$bg:vars.$ligh-white,$fn:16px,$lh:18px,$co:vars.$bg-color);
             padding: 0 20px;
-            background: vars.$ligh-white;
-            font-size: 16px;
-            line-height: 18px;
-            color: vars.$bg-color;
             font-family: "Roboto-Regular";
-            border: 0;
           }
         }
 
@@ -1615,15 +1607,9 @@ header {
           }
 
           input[type="email"] {
-            width: 100%;
-            height: 65px;
+              @include mix.include($h:65px,$w:100%,$br:0,$bg:vars.$ligh-white,$fn:16px,$lh:18px,$co:vars.$bg-color);
             padding: 0 20px;
-            background: vars.$ligh-white;
-            font-size: 16px;
-            line-height: 18px;
-            color: vars.$bg-color;
             font-family: "Roboto-Regular";
-            border: 0;
             margin-top: 15px;
           }
         }
@@ -1639,17 +1625,12 @@ header {
             text-align: center;
           }
           textarea {
-            width: 100%;
-            height: 150px;
+              @include mixi.include($h:150px,$w:100%,$br:0,$bg:vars.$ligh-white,$fn:16px,$lh:18px,$co:vars.$bg-color);
             padding: 20px 20px;
-            font-size: 16px;
-            line-height: 18px;
-            color: vars.$bg-color;
             font-family: "Roboto-Regular";
             margin-top: 15px;
             resize: none;
-            background: vars.$ligh-white;
-            border: 0;
+          
           }
         }
 
@@ -1658,17 +1639,8 @@ header {
           margin: 25px auto 0;
 
           input[type="submit"] {
-            height: 60px;
-            width: 100%;
-            border: 2px slid vars.$white;
-            /*background: url(../images/arrow.png) no-repeat right;*/
-            background-color: vars.$yellow;
-            font-size: 16px;
-            line-height: 18px;
-            color: vars.$bg-color;
+              @include mixi.include($h:60px,$w:100%,$br:2px solid vars.$white,$bg:vars.$yellow,$fn:16px,$lh:18px,$co:vars.$bg-color);
             margin-left: 20px;
-            border: 0;
-            cursor: pointer;
 
             &:hover {
               background: vars.$bg-color;
@@ -1759,21 +1731,11 @@ footer {
               width: 100%;
             }
           span {
-            font-size: 16px;
-            line-height: 18px;
-            color: vars.$yellow;
-            font-family: "Roboto-Bold";
-            padding-left: 0;
-            border: 0;
+            @inclde mix.text($fn:16px,$lh:18px,$co:vars.$yellow,$fm:"Roboto-Bold",$br:0,$pl:0px);
           }
 
           h3 {
-            font-size: 24px;
-            line-height: 26px;
-            color: vars.$bg-color;
-            margin-top: 15px;
-            font-family: "Poppins-SemiBold";
-
+            @include mix.small($fn:24,$lh:26px,$co:vars.$bg-color,$fm:"Poppins-SemiBold",$tt:capitalize,$mt:15px);
 
             @include mix.breakpoint( md){
                 font-size: 18px;
@@ -1840,11 +1802,7 @@ footer {
         }
 
         h2 {
-          font-size: 20px;
-          line-height: 22px;
-          font-family: "Roboto-Bold";
-          color: vars.$white;
-          margin-top: 0;
+          @include mix.small($fn:20,$lh:26px,$co:vars.$white,$fm:"Poppins-SemiBold",$tt:capitalize,$mt:0px);
         }
 
         ul {
@@ -1860,10 +1818,7 @@ footer {
             }
 
             a {
-              font-size: 16px;
-              line-height: 18px;
-              color: vars.$ft;
-              font-family: "Roboto-Regular";
+              @include mix.box($fn:16px,$lh:18px,$d:inline-block,$co:vars.$ft,$fm:"Roboto-Regular);
 
               &:hover {
                 color: vars.$white;
@@ -1877,10 +1832,7 @@ footer {
         @extend.ft-box;
 
         p {
-          font-size: 16px;
-          color: vars.$white;
-          line-height: 40px;
-          font-family: "Roboto-Regular";
+          @include mix.small($fn:16px,$lh:40px,$co:vars.$white,$fm:"Roboto-Regular",$tt:none,$mt:0px);
           max-width: 136px;
           margin: 30px auto 0 0;
 
@@ -1890,12 +1842,8 @@ footer {
         }
 
         a {
-          display: inline-block;
-          font-size: 16px;
-          line-height: 18px;
-          font-family: "Roboto-Bold";
+           @include mix.box($fn:16px,$lh:18px,$d:inline-block,$co:vars.$ft,$fm:"Roboto-Bold");
           background: vars.$yellow;
-          color: vars.$bg-color;
           padding: 15px 30px;
           margin-top: 30px;
 
@@ -1922,9 +1870,7 @@ footer {
         }
 
         a {
-          font-size: 20px;
-          line-height: 22px;
-          color: vars.$white;
+           @include mix.box($fn:20px,$lh:22px,$d:inline-block,$co:vars.$white,$fm:none);
           margin-left: 15px;
 
           &:first-child {
@@ -1947,12 +1893,8 @@ footer {
           float: none;
         }
         a {
-          display: inline-block;
-          font-size: 18px;
-          line-height: 20px;
-          color: vars.$white;
-          font-family: "Roboto-Bold";
-
+           @include mix.box($fn:18px,$lh:20px,$d:inline-block,$co:vars.$white,$fm:"Roboto-Bold");
+      
           &:hover {
             color: vars.$yellow;
           }
